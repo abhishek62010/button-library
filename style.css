@@ -1,0 +1,206 @@
+
+/* =================================
+   STEP 1: DESIGN TOKENS
+================================= */
+
+:root {
+
+    /* Brand colours */
+    --color-brand: #6F4E37;
+    --color-brand-hover: #5B3F2D;
+    --color-brand-active: #493222;
+
+    /* Background colours */
+    --color-background: #F5EBDD;
+    --color-surface: #FFFFFF;
+
+    /* Text colours */
+    --color-text: #2D2926;
+    --color-text-muted: #766C64;
+
+    /* Border and focus */
+    --color-border: #D8C9B8;
+    --color-focus: #B77B43;
+
+    /* Spacing */
+    --spacing-sm: 8px;
+    --spacing-md: 16px;
+    --spacing-lg: 24px;
+
+    /* Border radius */
+    --radius-sm: 6px;
+    --radius-md: 12px;
+    --radius-lg: 18px;
+
+    /* Typography */
+    --font-family: Arial, sans-serif;
+}
+
+
+/* =================================
+   GLOBAL STYLES
+================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: var(--spacing-lg);
+    font-family: var(--font-family);
+    background: var(--color-background);
+    color: var(--color-text);
+}
+
+
+/* =================================
+   HEADER
+================================= */
+
+header {
+    background: var(--color-brand);
+    color: var(--color-surface);
+    padding: var(--spacing-lg);
+    border-radius: var(--radius-lg);
+    text-align: center;
+}
+
+
+/* =================================
+   DEMO SECTION
+================================= */
+
+.demo {
+    background: var(--color-surface);
+    padding: var(--spacing-lg);
+    margin-top: var(--spacing-lg);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+}
+
+.demo > h2 {
+    margin: 0 0 var(--spacing-sm);
+}
+
+.demo > p {
+    color: var(--color-text-muted);
+}
+
+.button-group {
+    margin-top: 32px;
+    padding-top: 24px;
+    border-top: 1px solid var(--color-border);
+}
+
+.button-group h3 {
+    margin: 0 0 6px;
+}
+
+.button-group p {
+    margin: 0 0 var(--spacing-md);
+    color: var(--color-text-muted);
+}
+
+.button-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+}
+
+
+/* =================================
+   BUTTON
+================================= */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 46px;
+    background: var(--color-brand);
+    color: var(--color-surface);
+    padding: 0 18px;
+    border: 1px solid var(--color-brand);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    font: inherit;
+    font-weight: 700;
+    transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease, transform 160ms ease;
+}
+
+.btn:hover:not(:disabled) {
+    background: var(--color-brand-hover);
+    border-color: var(--color-brand-hover);
+    transform: translateY(-1px);
+}
+
+.btn:active:not(:disabled) {
+    background: var(--color-brand-active);
+    border-color: var(--color-brand-active);
+    transform: translateY(0);
+}
+
+.btn:focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 3px;
+}
+
+.btn:disabled {
+    cursor: not-allowed;
+    opacity: 0.55;
+}
+
+.btn-secondary {
+    background: #efe5dc;
+    border-color: #efe5dc;
+    color: var(--color-brand);
+}
+
+.btn-secondary:hover:not(:disabled) {
+    background: #e6d7c9;
+    border-color: #e6d7c9;
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--color-brand);
+}
+
+.btn-outline:hover:not(:disabled) {
+    background: var(--color-background);
+}
+
+.btn-small {
+    min-height: 36px;
+    padding: 0 13px;
+    border-radius: var(--radius-sm);
+    font-size: 14px;
+}
+
+.btn-large {
+    min-height: 54px;
+    padding: 0 24px;
+    border-radius: var(--radius-md);
+    font-size: 17px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: var(--spacing-md);
+    }
+
+    .demo {
+        padding: var(--spacing-md);
+    }
+
+    .button-row {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .button-row .btn {
+        width: 100%;
+    }
+}
