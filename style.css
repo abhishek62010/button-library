@@ -6,7 +6,7 @@
 :root {
 
     /* Brand colours */
-    --color-brand: #6F4E37;
+    --color-brand: #0eb8e3;
     --color-brand-hover: #5B3F2D;
     --color-brand-active: #493222;
 
@@ -16,7 +16,7 @@
 
     /* Text colours */
     --color-text: #2D2926;
-    --color-text-muted: #766C64;
+    --color-text-muted: #98c70c;
 
     /* Border and focus */
     --color-border: #D8C9B8;

@@ -1,6 +1,6 @@
-# Button Library
+# Brew & Bean Button Library
 
-A responsive coffee-shop button showcase built with HTML and CSS. It demonstrates reusable primary, secondary, and outline buttons, plus small, regular, and large sizes.
+A simple, responsive button-style showcase built with plain HTML and CSS.
 
 ## Live project
 
@@ -8,13 +8,20 @@ https://abhishek62010.github.io/button-library/
 
 ## Run locally
 
-Open `index.html` in a browser, or start a local server from this folder:
+Open `index.html` in your browser, or start a local server from this folder:
 
 ```bash
 python -m http.server 8000
 ```
 
 Then visit http://localhost:8000.
+
+## Button examples
+
+- Primary buttons for key actions
+- Secondary buttons for supporting actions
+- Outline buttons for quieter actions
+- Small, regular, and large button sizes
 
 ## Project files
 
